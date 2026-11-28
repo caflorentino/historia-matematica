@@ -21,15 +21,16 @@
 - Leonor Solano, 27/10, [Emmy Noether](https://carlos-florentino.wdfiles.com/local--files/historia/Emmy-Noether.pdf)
 
 #### Apresentações (tópicos)
-- Rita Agra, Proporções e escalas musicais, 27/11
-- Inês Silva, Criptografia e teoria dos números, 4/12
-- Rodrigo Correia, Poliedros e a fórmula de Euler, 4/12
-- Yi Fei, O princípio de Inclusão-Exclusão, 4/12
-- Sara Estevéns, O teorema das 4 cores, 15/12
+- Rita Agra, _Proporções e escalas musicais_, 27/11
+- Inês Silva, _Criptografia e teoria dos números_, 4/12
+- Rodrigo Correia, _Poliedros e a fórmula de Euler_, 4/12
+- Yi Fei, _O princípio de Inclusão-Exclusão_, 4/12
+- Sara Estevéns, _O teorema das 4 cores_, 15/12
+- Salvador Telhada, _Existência e suavidade das equações de Navier-Stokes_, 15/12
 - Guilherme Marques, 18/12
-- Runze Zhu, O nascimento da teoria de Grupos, 18/12
-- Ana Rute, A História dos números Primos, 18/12
-- Leonor Solano, Classificação das superfícies compactas
+- Runze Zhu, _O nascimento da teoria de Grupos_, 18/12
+- Ana Rute, _A História dos números Primos_, 18/12
+- Leonor Solano, _Classificação das superfícies compactas_
 
 <!--
 #### Enunciados de Testes/Exames de anos anteriores
