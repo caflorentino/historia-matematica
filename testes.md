@@ -29,7 +29,7 @@
 - Salvador Telhada, _Existência e suavidade das equações de Navier-Stokes_, 15/12
 - Guilherme Marques, 18/12
 - Runze Zhu, _O nascimento da teoria de Grupos_, 18/12
-- Ana Rute, _A História dos números Primos_, 18/12
+- Ana Rute, _Sistemas de numeração, notações, e seu impacto_, 18/12
 - Leonor Solano, _Classificação das superfícies compactas_
 
 <!--
