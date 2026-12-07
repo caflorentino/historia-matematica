@@ -49,4 +49,4 @@ O outro tema (igualmente 20 minutos, até 5 minutos de perguntas) deve ser escol
 - [Funções, Séries, etc](http://cfloren.wdfiles.com/local--files/historia/Funcoes-Series.pdf)
 
 #### Parte IV: Séculos XIX e Posterior
-- [O nascimento da Topologia](http://cfloren.wdfiles.com/local--files/historia/Hist-Topologia.pdf)
+- [O nascimento da Topologia](http://carlos-florentino.wdfiles.com/local--files/historia/Hist-Topologia.pdf)
