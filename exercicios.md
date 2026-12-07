@@ -41,9 +41,12 @@ O outro tema (igualmente 20 minutos, até 5 minutos de perguntas) deve ser escol
 - [Grécia, Parte 1](http://cfloren.wdfiles.com/local--files/historia/Grecia-Parte1.pdf)
 - [Grécia, Parte 2](http://cfloren.wdfiles.com/local--files/historia/Grecia-Parte2.pdf)
 
-#### Parte II: Europa e nascimento do cálculo
+#### Parte II: Idade Média e Renascimento
 - [Europa, Renascimento](http://cfloren.wdfiles.com/local--files/historia/Europa-XVI.pdf)
-- [Europa, Pré-Cálculo](http://cfloren.wdfiles.com/local--files/historia/Europa-XVII.pdf)
 
-#### Parte III: Séculos XVIII e XIX
+#### Parte III: Fundamentos da Matemática Moderna
+- [Europa, Pré-Cálculo](http://cfloren.wdfiles.com/local--files/historia/Europa-XVII.pdf)
+- [Funções, Séries, etc](http://cfloren.wdfiles.com/local--files/historia/Funcoes-Series.pdf)
+
+#### Parte IV: Séculos XIX e Posterior
 - [O nascimento da Topologia](http://cfloren.wdfiles.com/local--files/historia/Hist-Topologia.pdf)
