@@ -30,7 +30,7 @@
 - Guilherme Marques, 18/12
 - Runze Zhu, _O nascimento da teoria de Grupos_, 18/12
 - Ana Rute, _Sistemas de numeração, notações, e seu impacto_, 18/12
-- Leonor Solano, _Classificação das superfícies compactas_
+- Leonor Solano, _Classificação das superfícies compactas_, 15/12
 
 <!--
 #### Enunciados de Testes/Exames de anos anteriores
