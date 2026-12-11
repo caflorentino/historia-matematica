@@ -6,7 +6,7 @@
 [Teste 2 Modelo](https://cfloren.wdfiles.com/local--files/historia/Modelo-Teste2.pdf)
 
 - [Teste 1](https://cfloren.wdfiles.com/local--files/historia/Teste1-R.pdf) (c/ resolução) - 30 Out. 2026, 15:30, SALA 6.2.50 - [Notas do Teste 1](notas.md)
-- Teste 2 - 11 Dez. 2026
+- Teste 2 - 11 Dez. 2026, 15:30, SALA 6.2.50
 
 #### Apresentações (personalidades)
 - Runze Zhu, 9/10, [Alan Turing](https://carlos-florentino.wdfiles.com/local--files/historia/Runze-Zhu.pdf)
