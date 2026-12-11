@@ -29,10 +29,12 @@
 - Yi Fei, _O princípio de Inclusão-Exclusão_, 4/12
 - Sara Estevéns, _O teorema das 4 cores_, 15/12
 - Salvador Telhada, _Existência e suavidade das equações de Navier-Stokes_, 15/12
-- Guilherme Marques, 18/12
+- Leonor Solano, _Classificação das superfícies compactas_, 15/12
+- Beatriz Segurado, _Pi : história, uso, e aproximações_, 15/12
+- Guilherme Marques, _Resolução de polinómios do 3º e 4º graus_, 18/12
 - Runze Zhu, _O nascimento da teoria de Grupos_, 18/12
 - Ana Rute, _Sistemas de numeração, notações, e seu impacto_, 18/12
-- Leonor Solano, _Classificação das superfícies compactas_, 15/12
+
 
 <!--
 #### Enunciados de Testes/Exames de anos anteriores
